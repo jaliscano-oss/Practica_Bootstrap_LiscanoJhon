@@ -1,0 +1,189 @@
+        /* Reset base y variables */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f8fafc;
+            scroll-behavior: smooth;
+        }
+
+        /* Hero con gradiente dinámico */
+        .hero-proyeccion {
+            background: linear-gradient(135deg, #0B1120 0%, #1A2A44 100%);
+            color: white;
+            padding: 5rem 0 6rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-proyeccion h1 {
+            font-weight: 700;
+            font-size: 3.2rem;
+            letter-spacing: -0.02em;
+        }
+
+        .hero-badge {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(4px);
+            border-radius: 100px;
+            padding: 0.4rem 1rem;
+            font-size: 0.85rem;
+            font-weight: 500;
+            display: inline-block;
+            margin-bottom: 1.5rem;
+        }
+
+        .card-vision {
+            border: none;
+            border-radius: 1.5rem;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.02);
+            background: white;
+        }
+
+        .card-vision:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 25px 35px -12px rgba(0, 0, 0, 0.15);
+        }
+
+        .timeline-icon {
+            width: 52px;
+            height: 52px;
+            background: #1e3a8a;
+            border-radius: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.6rem;
+            color: white;
+        }
+
+        .skill-tag {
+            background: #eef2ff;
+            color: #1e3a8a;
+            padding: 0.4rem 1rem;
+            border-radius: 40px;
+            font-weight: 500;
+            font-size: 0.85rem;
+            margin: 0.2rem;
+            display: inline-block;
+        }
+
+        .footer-proyeccion {
+            background: #0f172a;
+            color: #cbd5e1;
+            border-top: 1px solid #1e293b;
+        }
+
+        /* Botones personalizados */
+        .btn-outline-custom {
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: white;
+            border-radius: 40px;
+            padding: 0.5rem 1.5rem;
+            transition: all 0.2s;
+            background: transparent;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-outline-custom:hover {
+            background: white;
+            color: #0B1120;
+            border-color: white;
+        }
+
+        .btn-primary-custom {
+            background: #3b82f6;
+            border: none;
+            border-radius: 40px;
+            padding: 0.6rem 1.8rem;
+            font-weight: 500;
+            transition: all 0.2s;
+            color: white;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary-custom:hover {
+            background: #2563eb;
+            transform: scale(1.02);
+        }
+
+        section {
+            scroll-margin-top: 2rem;
+        }
+
+        /* Ajustes para carrusel: imágenes y vídeos */
+        .carousel-item img,
+        .carousel-item video {
+            object-fit: cover;
+            height: 480px;
+            width: 100%;
+        }
+
+        /* Para que el backdrop funcione correctamente */
+        .backdrop-blur-sm {
+            backdrop-filter: blur(4px);
+        }
+
+        /* Corrección de navbar fijo para que no tape el contenido */
+        body {
+            padding-top: 76px;
+        }
+
+        @media (max-width: 768px) {
+            .hero-proyeccion h1 {
+                font-size: 2.2rem;
+            }
+
+            .carousel-item img,
+            .carousel-item video {
+                height: 320px;
+            }
+
+            body {
+                padding-top: 68px;
+            }
+        }
+
+        /* Ajustes para target de scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Clase para botones sin fondo pero elegantes */
+        .btn-outline-light.btn-sm {
+            border-radius: 40px;
+        }
+
+        /* Estilo para enlaces de navbar */
+        .navbar-nav .nav-link {
+            font-weight: 500;
+            transition: 0.2s;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: #60a5fa !important;
+        }
+
+        /* Fondo de tarjetas en timeline */
+        .bg-opacity-10 {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        /* Ajustes para formulario */
+        .form-control.bg-dark.bg-opacity-50 {
+            background-color: rgba(0, 0, 0, 0.4) !important;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .form-control:focus {
+            box-shadow: 0 0 0 0.2rem rgba(59, 130, 246, 0.25);
+            border-color: #3b82f6;
+        }

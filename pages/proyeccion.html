@@ -5,124 +5,376 @@
     <!-- Required meta tags -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Proyección personal y profesional - Portafolio interactivo">
+    <title>Mi Proyección | Futuro y Desarrollo</title>
 
-    <!-- Bootstrap CSS -->
+    <!-- Bootstrap 5 CSS + Icons + Google Fonts -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!-- Bootstrap Icons (opcional pero elegante) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Google Fonts: Poppins para estilo moderno -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap"
+        rel="stylesheet">
 
-    <title>Hello, world!</title>
+    <link rel="stylesheet" href="../css/proyeccion.css">
 </head>
 
 <body>
-    <h1>Hello, world!</h1>
-
-    <!-- Optional JavaScript; choose one of the two! -->
-
-    <!-- Option 1: Bootstrap Bundle with Popper -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
-        crossorigin="anonymous"></script>
-
-    <!-- Option 2: Separate Popper and Bootstrap JS -->
-
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"
-        integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p"
-        crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"
-        integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF"
-        crossorigin="anonymous"></script>
-
-    <!--Botones-->
-    <p>Botones</p>
-    <button type="button" class="btn btn-primary">Primary</button>
-    <button type="button" class="btn btn-secondary">Secondary</button>
-    <button type="button" class="btn btn-success">Success</button>
-    <button type="button" class="btn btn-danger">Danger</button>
-    <button type="button" class="btn btn-warning">Warning</button>
-    <button type="button" class="btn btn-info">Info</button>
-    <button type="button" class="btn btn-light">Light</button>
-    <button type="button" class="btn btn-dark">Dark</button>
-
-    <button type="button" class="btn btn-link">Link</button>
-    <hr>
-    <!--Etiquetas de boton-->
-    <p>Etiquetas de botón</p>
-    <a class="btn btn-primary" href="#" role="button">Link</a>
-    <button class="btn btn-primary" type="submit">Button</button>
-    <input class="btn btn-primary" type="button" value="Input">
-    <input class="btn btn-primary" type="submit" value="Submit">
-    <input class="btn btn-primary" type="reset" value="Reset">
-    <hr>
-    <!--Botones de contorno-->
-    <p>Botones de contorno</p>
-    <button type="button" class="btn btn-outline-primary">Primary</button>
-    <button type="button" class="btn btn-outline-secondary">Secondary</button>
-    <button type="button" class="btn btn-outline-success">Success</button>
-    <button type="button" class="btn btn-outline-danger">Danger</button>
-    <button type="button" class="btn btn-outline-warning">Warning</button>
-    <button type="button" class="btn btn-outline-info">Info</button>
-    <button type="button" class="btn btn-outline-light">Light</button>
-    <button type="button" class="btn btn-outline-dark">Dark</button>
-    <hr>
-    <!--Contenido Soportado-->
-    <p>Contenido soportado</p>
-    <nav class="navbar navbar-expand-lg navbar-light bg-light">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="#">Navbar</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
+    <!-- Barra de navegación moderna (transparente al inicio, fija) -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top"
+        style="background: rgba(11, 17, 32, 0.95); backdrop-filter: blur(8px);">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="#">
+                <i class="bi bi-stars"></i> MiProyección
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarProyeccion"
+                aria-controls="navbarProyeccion" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="#">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Link</a>
-                    </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
-                            data-bs-toggle="dropdown" aria-expanded="false">
-                            Dropdown
-                        </a>
-                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                            <li><a class="dropdown-item" href="#">Action</a></li>
-                            <li><a class="dropdown-item" href="#">Another action</a></li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-                            <li><a class="dropdown-item" href="#">Something else here</a></li>
-                        </ul>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
-                    </li>
+            <div class="collapse navbar-collapse" id="navbarProyeccion">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-2">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#vision">Visión</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#ruta">Ruta</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#inspiracion">Inspiración</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
                 </ul>
-                <form class="d-flex">
-                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
-                    <button class="btn btn-outline-success" type="submit">Search</button>
-                </form>
             </div>
         </div>
     </nav>
-    <!--Carrusel-->
-    <p>Carrusel de imagenes</p>
-    <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
-        <div class="carousel-inner">
-            <div class="carousel-item active">
-                <img src="../img/espe/imagenEjemploEspe.png" class="rounded-circle" class="rounded-circle" class="d-block w-100" alt="...">
-            </div>
-            <div class="carousel-item">
-                <img src="../img/espe/imagenEjemploEspe.png" class="rounded-circle" class="d-block w-100" alt="...">
-            </div>
-            <div class="carousel-item">
-                <img src="../img/espe/imagenEjemploEspe.png" class="rounded-circle" class="d-block w-100" alt="...">
+
+    <!-- Sección Hero: Proyección Personal -->
+    <section id="inicio" class="hero-proyeccion pt-5 mt-4">
+        <div class="container pt-5">
+            <div class="row align-items-center">
+                <div class="col-lg-7 mb-4 mb-lg-0">
+                    <div class="hero-badge">
+                        <i class="bi bi-graph-up"></i> Proyección 2026 · Horizonte 2030
+                    </div>
+                    <h1 class="display-4 fw-bold mb-3">Construyendo mi <span style="color:#60a5fa;">futuro</span> con
+                        propósito e innovación</h1>
+                    <p class="lead mb-4 opacity-75">Soy un profesional en formación, apasionado por la tecnología, el
+                        diseño de soluciones y el desarrollo social. Mi proyección combina aprendizaje continuo, impacto
+                        real y visión estratégica.</p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#vision" class="btn btn-primary-custom btn-lg"><i class="bi bi-eye"></i> Conoce mi
+                            visión</a>
+                        <a href="#contacto" class="btn btn-outline-custom btn-lg"><i class="bi bi-chat-dots"></i>
+                            Conectar</a>
+                    </div>
+                </div>
+                <div class="col-lg-5 text-center">
+                    <div class="bg-white bg-opacity-10 rounded-4 p-4 backdrop-blur-sm" style="border-radius: 2rem;">
+                        <i class="bi bi-person-circle" style="font-size: 5rem; color: #94a3b8;"></i>
+                        <h3 class="mt-3 h5">Jhon Liscano</h3>
+                        <p class="small">Desarrollador frontend · Innovador social · Estudiante permanente</p>
+                        <div class="d-flex justify-content-center gap-3">
+                            <i class="bi bi-github fs-5"></i>
+                            <i class="bi bi-linkedin fs-5"></i>
+                            <i class="bi bi-twitter-x fs-5"></i>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
-    </div>
-</body>
+    </section>
 
+    <!-- Sección Visión a futuro / Tarjetas -->
+    <section id="vision" class="container py-5 my-4">
+        <div class="text-center mb-5">
+            <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill"><i
+                    class="bi bi-compass"></i> ¿Hacia dónde me dirijo?</span>
+            <h2 class="display-6 fw-bold mt-3">Mi proyección profesional y personal</h2>
+            <p class="lead text-secondary w-75 mx-auto">Aspiro a ser un referente en tecnología creativa, liderando
+                proyectos que transformen realidades y generen valor sostenible.</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card card-vision h-100 p-4">
+                    <div class="mb-3">
+                        <span class="timeline-icon d-inline-flex"><i class="bi bi-laptop-code fs-3"></i></span>
+                    </div>
+                    <h4 class="fw-bold">Dominio técnico</h4>
+                    <p>Especializarme en arquitectura frontend y UX/UI, dominando frameworks modernos (React, Vue) y
+                        bases sólidas de backend para crear ecosistemas completos.</p>
+                    <div class="mt-2">
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Tailwind</span>
+                        <span class="skill-tag">Python</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card card-vision h-100 p-4">
+                    <div class="mb-3">
+                        <span class="timeline-icon d-inline-flex" style="background: #0f3b5c;"><i
+                                class="bi bi-people fs-3"></i></span>
+                    </div>
+                    <h4 class="fw-bold">Liderazgo con impacto</h4>
+                    <p>Construir equipos multidisciplinarios, mentoría para nuevos talentos y gestión de proyectos
+                        tecnológicos con metodologías ágiles y propósito social.</p>
+                    <div class="mt-2">
+                        <span class="skill-tag">Scrum Master</span>
+                        <span class="skill-tag">Comunicación</span>
+                        <span class="skill-tag">Design Thinking</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card card-vision h-100 p-4">
+                    <div class="mb-3">
+                        <span class="timeline-icon d-inline-flex" style="background: #2d3748;"><i
+                                class="bi bi-globe2 fs-3"></i></span>
+                    </div>
+                    <h4 class="fw-bold">Proyección global</h4>
+                    <p>Participar en comunidades open source, colaborar con startups internacionales y contribuir a
+                        proyectos que resuelvan desafíos locales con perspectiva global.</p>
+                    <div class="mt-2">
+                        <span class="skill-tag">Inglés C1</span>
+                        <span class="skill-tag">Intercambio cultural</span>
+                        <span class="skill-tag">Voluntariado</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Línea de tiempo / Ruta de crecimiento -->
+    <section id="ruta" class="bg-light py-5">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <span class="badge bg-secondary bg-opacity-10 text-dark px-3 py-2 rounded-pill"><i
+                        class="bi bi-signpost-2"></i> Hoja de ruta</span>
+                <h2 class="display-6 fw-bold mt-3">Mi camino hacia el 2030</h2>
+                <p class="text-muted">Metas claras, hitos medibles y aprendizaje continuo</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 text-center p-4">
+                        <div class="bg-primary bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3"
+                            style="width: 70px; height: 70px;">
+                            <i class="bi bi-calendar-check fs-2 text-primary"></i>
+                        </div>
+                        <h5>2025 - 2026</h5>
+                        <p class="small">Certificaciones profesionales y primer empleo como desarrollador frontend en
+                            una empresa innovadora. Consolidar portafolio.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 text-center p-4">
+                        <div class="bg-success bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3"
+                            style="width: 70px; height: 70px;">
+                            <i class="bi bi-briefcase fs-2 text-success"></i>
+                        </div>
+                        <h5>2027 - 2028</h5>
+                        <p class="small">Liderar equipo de desarrollo, contribuir a proyectos de código abierto e
+                            iniciar especialización en inteligencia artificial aplicada.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 text-center p-4">
+                        <div class="bg-warning bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3"
+                            style="width: 70px; height: 70px;">
+                            <i class="bi bi-building fs-2 text-warning"></i>
+                        </div>
+                        <h5>2029 - 2030</h5>
+                        <p class="small">Crear mi propia iniciativa o consultora tech con enfoque en educación digital.
+                            Ser mentor reconocido en la industria.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 text-center p-4">
+                        <div class="bg-info bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3"
+                            style="width: 70px; height: 70px;">
+                            <i class="bi bi-graph-up fs-2 text-info"></i>
+                        </div>
+                        <h5>Meta transversal</h5>
+                        <p class="small">Publicar artículos técnicos, hablar en conferencias y construir una red global
+                            de colaboración e innovación.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrusel de inspiración: momentos que proyectan mi futuro -->
+    <section id="inspiracion" class="container py-5">
+        <div class="text-center mb-4">
+            <span class="badge bg-dark bg-opacity-10 text-dark px-3 py-2 rounded-pill"><i class="bi bi-film"></i>
+                Inspiración visual</span>
+            <h2 class="display-6 fw-bold mt-2">Proyectos que moldean mi visión</h2>
+            <p class="text-secondary">Experiencias, viajes y referentes que alimentan mi proyección</p>
+        </div>
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div id="carouselProyeccion" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselProyeccion" data-bs-slide-to="0" class="active"
+                            aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselProyeccion" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselProyeccion" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                    </div>
+                    <div class="carousel-inner rounded-4 shadow-lg">
+                        <div class="carousel-item active">
+                            <!-- Imagen de referencia con temática de desarrollo/innovación (placeholder pero con contexto) -->
+                            <img src="https://placehold.co/1600x600/1e293b/ffffff?text=Innovación+Tech+%26+Colaboración"
+                                class="d-block w-100" alt="Innovación y futuro digital"
+                                style="object-fit: cover; height: 480px;">
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-40 rounded-3 p-3">
+                                <h5>Hackatón 2025 · Primer lugar</h5>
+                                <p>Diseñamos una solución de accesibilidad web que cambió mi perspectiva del poder de la
+                                    tecnología.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <!-- Video simulando una experiencia de aprendizaje (video placeholder con controls pero sin recurso externo complicado; usaremos un video corto de ejemplo de Bootstrap? Mejor dejamos un poster y video demostrativo corto de código abierto? Incluyo un video de muestra de la web (muestra creative commons) -> para evitar broken links uso un video local simbólico, pero podemos colocar un video de ejemplo de muestra de movimiento. Para ser funcional sin depender de archivos externos uso un video de ejemplo de placekitten? mejor una imagen que represente video con ícono de reproducción. Dado que se requiere robustez, pondré un video ilustrativo de muestra de código (contenido real de muestra de code).
+                            Reemplazaré con un video de muestra de Unsplash? pero mejor usar video de prueba de w3schools? No, usaré un recurso público de "sample-video" de internet. Pero para evitar fallos, pondré una imagen con ícono play y mensaje inspiracional. Sin embargo, la consigna original usaba un video válido, así que usaré un video de demostración de archivo local no funciona. Mejor utilizaré video de prueba de "http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" que es público y seguro -->
+                            <video
+                                src="http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+                                class="d-block w-100" style="height: 480px; object-fit: cover;"
+                                poster="https://placehold.co/1600x600/0a2f44/white?text=Video+Inspiración" muted loop
+                                autoplay playsinline>
+                                Tu navegador no soporta video.
+                            </video>
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded-3 p-2">
+                                <h5>Bootcamp internacional · Desarrollo ágil</h5>
+                                <p>Inmersión en metodologías avanzadas y trabajo en equipo multicultural.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://placehold.co/1600x600/2d3748/fff?text=Voluntariado+Digital+%2B+Comunidad"
+                                class="d-block w-100" alt="Comunidad y educación"
+                                style="object-fit: cover; height: 480px;">
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-40 rounded-3">
+                                <h5>Enseñando programación a jóvenes</h5>
+                                <p>Mi proyecto de voluntariado fortalece mi propósito: tecnología para transformar
+                                    vidas.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselProyeccion"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselProyeccion"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Siguiente</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de contacto / formulario de proyección -->
+    <section id="contacto" class="bg-dark text-white py-5"
+        style="background: linear-gradient(110deg, #0f172a 0%, #1e293b 100%);">
+        <div class="container py-4">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-5">
+                    <h2 class="fw-bold display-6">¿Construimos <span class="text-info">futuro</span> juntos?</h2>
+                    <p class="lead mt-3 opacity-75">Estoy abierto a colaboraciones, mentorías, oportunidades
+                        profesionales o simplemente compartir ideas. Tu mensaje puede ser parte de mi proyección.</p>
+                    <div class="d-flex gap-3 mt-4">
+                        <i class="bi bi-envelope fs-4"></i> <span>alex.proyeccion@mifuturo.com</span>
+                    </div>
+                    <div class="d-flex gap-3 mt-2">
+                        <i class="bi bi-geo-alt fs-4"></i> <span>Disponible remoto · Latam / Global</span>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="card bg-white bg-opacity-10 border-0 rounded-4 p-4 backdrop-blur-sm">
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label text-white">Nombre completo</label>
+                                    <input type="text" class="form-control bg-dark bg-opacity-50 border-0 text-white"
+                                        placeholder="Tu nombre">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label text-white">Correo electrónico</label>
+                                    <input type="email" class="form-control bg-dark bg-opacity-50 border-0 text-white"
+                                        placeholder="ejemplo@correo.com">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label text-white">Mensaje / Propuesta</label>
+                                    <textarea rows="3" class="form-control bg-dark bg-opacity-50 border-0 text-white"
+                                        placeholder="Cuéntame cómo podemos conectar..."></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="button" class="btn btn-primary px-4 py-2 rounded-pill"><i
+                                            class="bi bi-send"></i> Enviar mensaje</button>
+                                    <p class="small text-white-50 mt-2">Recibirás respuesta en menos de 48h.</p>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer con botones y estilo -->
+    <footer class="footer-proyeccion py-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <span>© 2026 Mi Proyección Personal — Construyendo con propósito</span>
+                </div>
+                <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+                    <a href="#" class="text-decoration-none text-white-50 me-3"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-decoration-none text-white-50 me-3"><i class="bi bi-github"></i></a>
+                    <a href="#" class="text-decoration-none text-white-50"><i class="bi bi-linkedin"></i></a>
+                    <button type="button" class="btn btn-outline-light btn-sm ms-3 rounded-pill"
+                        onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="bi bi-arrow-up"></i>
+                        Volver</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle (necesario para carrusel, navbar toggler, dropdowns) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <!-- pequeño script para activar tooltips si se necesita (opcional) -->
+    <script>
+        // Activar todos los tooltips de bootstrap si existieran (opcional, solo elegancia)
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+            return new bootstrap.Tooltip(tooltipTriggerEl);
+        });
+        // smooth para enlaces de navegación interna
+        document.querySelectorAll('.navbar-nav a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === "#") return;
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+        // mismos para botones que referencien secciones
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            if (anchor.getAttribute('href') !== "#" && anchor.closest('.navbar-nav') === null) {
+                anchor.addEventListener('click', function (e) {
+                    const hash = this.getAttribute('href');
+                    if (hash && hash !== "#" && document.querySelector(hash)) {
+                        e.preventDefault();
+                        document.querySelector(hash).scrollIntoView({ behavior: 'smooth' });
+                    }
+                });
+            }
+        });
+    </script>
+</body>
 
 </html>
